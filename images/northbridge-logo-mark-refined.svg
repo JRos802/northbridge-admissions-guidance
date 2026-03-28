@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Northbridge Admissions Guidance emblem</title>
+  <desc id="desc">Rounded square emblem with a bridge-inspired arch in forest green, cream, and muted gold.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fcf9f3"/>
+      <stop offset="100%" stop-color="#efe5d5"/>
+    </linearGradient>
+    <linearGradient id="arch" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2d5a49"/>
+      <stop offset="100%" stop-color="#17382d"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <rect x="16" y="16" width="96" height="96" rx="24" fill="#17382d"/>
+  <path d="M31 82c8-23 20-34 33-34s25 11 33 34" fill="none" stroke="#d6bf91" stroke-linecap="round" stroke-width="8"/>
+  <path d="M41 86h46" stroke="#fcf9f3" stroke-linecap="round" stroke-width="6"/>
+  <path d="M41 86c5-17 12-25 23-25s18 8 23 25" fill="none" stroke="url(#arch)" stroke-linecap="round" stroke-width="10"/>
+  <circle cx="64" cy="49" r="7" fill="#d6bf91"/>
+</svg>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Update the placeholder domain and social image URL before launch. -->
+  <title>Contact | Northbridge Admissions Guidance</title>
+  <meta name="description" content="Contact Northbridge Admissions Guidance to ask about support for U.S. undergraduate admissions, including planning, essays, applications, and family advising.">
+  <meta name="theme-color" content="#1d4335">
+  <meta property="og:title" content="Contact | Northbridge Admissions Guidance">
+  <meta property="og:description" content="Send an inquiry to Northbridge Admissions Guidance using a static-site-ready contact form.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.northbridgeguidance.com/contact.html">
+  <meta property="og:image" content="https://www.northbridgeguidance.com/images/og-image.svg">
+  <meta property="og:site_name" content="Northbridge Admissions Guidance">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/northbridge-favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="container header-shell">
+        <a class="brand brand-home-link" href="index.html" aria-label="Northbridge Admissions Guidance home">
+          <img class="brand-logo brand-logo-full brand-logo-header" src="images/northbridge-logo-full.svg" alt="" width="349" height="80">
+          <img class="brand-logo brand-logo-mark" src="images/northbridge-logo-mark-refined.svg" alt="" width="56" height="56">
+        </a>
+
+        <details class="nav-disclosure" data-menu>
+          <summary class="menu-toggle" aria-label="Open site navigation">
+            <span class="menu-toggle-label">Menu</span>
+            <span class="menu-toggle-helper">Pages and policies</span>
+            <span class="menu-toggle-icon" aria-hidden="true"></span>
+          </summary>
+
+          <nav class="site-menu" aria-label="Primary">
+            <div class="menu-panel">
+              <p class="menu-eyebrow">Northbridge</p>
+              <ul class="menu-list">
+                <li><a class="menu-link" href="index.html">Home</a></li>
+                <li><a class="menu-link" href="services.html">Services</a></li>
+                <li><a class="menu-link" href="about.html">About</a></li>
+                <li><a class="menu-link" href="contact.html" aria-current="page">Contact</a></li>
+                <li>
+                  <details class="menu-subnav">
+                    <summary class="menu-link menu-link-summary">Resources and policies</summary>
+                    <div class="submenu-grid">
+                      <a href="faq.html">FAQ</a>
+                      <a href="privacy.html">Privacy Policy</a>
+                      <a href="terms.html">Terms / Disclaimer</a>
+                    </div>
+                  </details>
+                </li>
+              </ul>
+
+              <div class="menu-card">
+                <p class="menu-card-title">A low-pressure first step.</p>
+                <p>Share a little context about your family and the type of support you are considering.</p>
+                <a class="button button-light" href="#contact-form">Go to the form</a>
+              </div>
+            </div>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container page-hero-grid">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h1>Tell us a little about your family&apos;s questions.</h1>
+            <p class="lead">A short message is enough. Northbridge will review the inquiry and reply with next steps or a suggestion for an introductory conversation.</p>
+          </div>
+          <aside class="page-aside-card">
+            <p class="panel-kicker">What happens next</p>
+            <h2>Simple and low pressure.</h2>
+            <p>After you submit the form, expect a response with a suggested next step, a request for a little more context, or a proposed time to connect.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-layout">
+          <div class="form-card">
+            <!-- Replace the Formspree endpoint below with your live form ID before launch. -->
+            <form id="contact-form" class="contact-form" data-contact-form method="POST" action="https://formspree.io/f/your-form-id" novalidate>
+              <input type="hidden" name="_subject" value="New Northbridge Admissions Guidance inquiry">
+              <div class="honeypot-field" aria-hidden="true">
+                <label for="company">Leave this field blank</label>
+                <input id="company" name="company" type="text" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="form-status" data-form-status aria-live="polite"></div>
+
+              <div class="form-grid">
+                <div class="field">
+                  <label for="parent-name">Parent name <span aria-hidden="true">*</span></label>
+                  <input id="parent-name" name="parentName" type="text" autocomplete="name" required>
+                  <p class="field-error" data-error-for="parentName"></p>
+                </div>
+
+                <div class="field">
+                  <label for="student-name">Student name <span aria-hidden="true">*</span></label>
+                  <input id="student-name" name="studentName" type="text" autocomplete="off" required>
+                  <p class="field-error" data-error-for="studentName"></p>
+                </div>
+
+                <div class="field">
+                  <label for="email">Email <span aria-hidden="true">*</span></label>
+                  <input id="email" name="email" type="email" autocomplete="email" required>
+                  <p class="field-error" data-error-for="email"></p>
+                </div>
+
+                <div class="field">
+                  <label for="country">Country <span aria-hidden="true">*</span></label>
+                  <input id="country" name="country" type="text" autocomplete="country-name" required>
+                  <p class="field-error" data-error-for="country"></p>
+                </div>
+
+                <div class="field">
+                  <label for="grade">Student&apos;s current school year / grade <span aria-hidden="true">*</span></label>
+                  <input id="grade" name="grade" type="text" autocomplete="off" placeholder="Example: Grade 11 / Year 12" required>
+                  <p class="field-error" data-error-for="grade"></p>
+                </div>
+
+                <div class="field">
+                  <label for="support">What support are you looking for? <span aria-hidden="true">*</span></label>
+                  <select id="support" name="support" required>
+                    <option value="">Select an option</option>
+                    <option value="list-building">University list building</option>
+                    <option value="applications">Application planning</option>
+                    <option value="essays">Essays and supplemental writing</option>
+                    <option value="interviews">Recommendations or interview preparation</option>
+                    <option value="family-advising">Parent or student advising</option>
+                    <option value="resources">Webinars or written resources</option>
+                    <option value="one-on-one">One-on-one support</option>
+                  </select>
+                  <p class="field-error" data-error-for="support"></p>
+                </div>
+
+                <div class="field field-full">
+                  <label for="message">Message <span aria-hidden="true">*</span></label>
+                  <textarea id="message" name="message" rows="6" placeholder="Share a little context about the student, your timeline, and what would be most helpful." required></textarea>
+                  <p class="field-error" data-error-for="message"></p>
+                </div>
+
+                <div class="field field-full checkbox-field">
+                  <div class="checkbox-row">
+                    <input id="consent" name="consent" type="checkbox" value="yes" required>
+                    <label for="consent">I consent to being contacted about this inquiry. <span aria-hidden="true">*</span></label>
+                  </div>
+                  <p class="field-error" data-error-for="consent"></p>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button class="button" type="submit" data-submit-button>Send inquiry</button>
+                <p class="form-note">Privacy note: please avoid sending passports, government IDs, passwords, or other highly sensitive information through this form.</p>
+              </div>
+            </form>
+          </div>
+
+          <aside class="contact-sidebar">
+            <div class="surface-card">
+              <p class="card-kicker">After submission</p>
+              <h2>What to expect</h2>
+              <ul class="stack-list">
+                <li>Your message is reviewed with care, not routed into a marketing sequence.</li>
+                <li>You receive a reply with next steps, follow-up questions, or a suggested introductory meeting.</li>
+                <li>If email is easier, you can also write directly using the address below.</li>
+              </ul>
+            </div>
+
+            <div class="surface-card">
+              <p class="card-kicker">Email</p>
+              <h2>Prefer to write directly?</h2>
+              <p><a class="text-link" href="mailto:hello@northbridgeguidance.com">hello@northbridgeguidance.com</a></p>
+              <p class="small-text">Update this placeholder address before launch if you plan to use a different business email.</p>
+            </div>
+
+            <div class="surface-card">
+              <p class="card-kicker">Form setup</p>
+              <h2>Static-site compatible by design</h2>
+              <p>This form is ready to connect to Formspree, Netlify Forms, or another lightweight static form service without any backend setup or build tooling.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand footer-brand-link" href="index.html" aria-label="Northbridge Admissions Guidance home">
+            <img class="brand-logo brand-logo-full brand-logo-footer" src="images/northbridge-logo-full.svg" alt="" width="320" height="73">
+          </a>
+          <p>Support for international families navigating U.S. undergraduate admissions with clarity, care, and practical structure.</p>
+        </div>
+
+        <div>
+          <p class="footer-heading">Explore</p>
+          <ul class="footer-links">
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-heading">Policies</p>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms / Disclaimer</a></li>
+            <li><a href="mailto:hello@northbridgeguidance.com">hello@northbridgeguidance.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>&copy; <span class="js-year">2026</span> Northbridge Admissions Guidance. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
