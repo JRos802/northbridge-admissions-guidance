@@ -4,28 +4,28 @@
    ------------------------------ */
 
 :root {
-  --forest-950: #122a20;
-  --forest-900: #17382d;
-  --forest-800: #1d4335;
-  --forest-700: #2d5a49;
-  --forest-600: #4b7663;
-  --sage-300: #c6d4c7;
+  --forest-950: #11243a;
+  --forest-900: #183652;
+  --forest-800: #22486b;
+  --forest-700: #356487;
+  --forest-600: #5a86a7;
+  --sage-300: #c7d6e2;
   --gold-500: #b89456;
   --gold-300: #d6bf91;
   --cream-100: #fcf9f3;
   --cream-200: #f7f2e8;
   --cream-300: #efe5d5;
   --sand-300: #ddcfba;
-  --ink-900: #23312b;
-  --ink-700: #55635d;
-  --ink-600: #697771;
-  --line-soft: rgba(23, 56, 45, 0.12);
-  --line-strong: rgba(23, 56, 45, 0.2);
+  --ink-900: #223140;
+  --ink-700: #586774;
+  --ink-600: #6e7d8b;
+  --line-soft: rgba(24, 54, 82, 0.12);
+  --line-strong: rgba(24, 54, 82, 0.2);
   --error: #8c2f22;
-  --success-bg: rgba(75, 118, 99, 0.14);
+  --success-bg: rgba(90, 134, 167, 0.14);
   --error-bg: rgba(140, 47, 34, 0.1);
-  --shadow-soft: 0 16px 40px rgba(19, 42, 32, 0.08);
-  --shadow-strong: 0 24px 60px rgba(19, 42, 32, 0.14);
+  --shadow-soft: 0 16px 40px rgba(17, 36, 58, 0.08);
+  --shadow-strong: 0 24px 60px rgba(17, 36, 58, 0.14);
   --radius-lg: 28px;
   --radius-md: 20px;
   --radius-sm: 14px;
